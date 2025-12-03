@@ -1,0 +1,90 @@
+@charset "UTF-8";
+* {
+  font-family: "Montserrat", sans-serif;
+}
+
+header {
+  background-color: #fff;
+  box-shadow: 0px 2px 10px 2px rgba(1, 1, 1, 0.2);
+}
+
+.sobre-a-bebida {
+  color: rgba(33, 38, 37, 0.7294117647);
+}
+
+.brand {
+  font-family: "Limelight", sans-serif;
+  color: #212625;
+}
+
+.nav-link {
+  color: rgba(115, 64, 37, 0.7450980392);
+}
+.nav-link:hover {
+  color: #592C1C;
+}
+
+#cardapio .nav-pills .nav-link {
+  color: rgba(115, 64, 37, 0.7450980392);
+}
+
+.carousel-inner img {
+  width: 1296px;
+}
+
+.social-links li {
+  list-style: none;
+  display: inline;
+}
+.social-links a {
+  text-decoration: none;
+}
+
+#eventos, #fale-conosco {
+  color: #fff;
+  background-color: rgba(115, 64, 37, 0.9764705882);
+}
+
+#eventos img {
+  width: 100%;
+  object-fit: cover;
+  height: 200px;
+}
+
+#cardapio, #sobre-a-cafeteria {
+  background-color: #fff;
+}
+#cardapio button.fw-bold, #sobre-a-cafeteria button.fw-bold {
+  color: #fff;
+}
+
+#cardapio img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.nav-link.active {
+  background-color: #A64826 !important; /* cor que você quiser */
+  color: #fff !important;
+}
+
+#botao-enviar {
+  background-color: #592C1C;
+  margin-left: 210px;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: #fff;
+}
+#botao-enviar:hover {
+  background-color: #462316;
+}
+
+@media (max-width: 767px) {
+  .carousel-item img {
+    height: 280px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

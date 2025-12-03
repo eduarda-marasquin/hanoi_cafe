@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanoi Cafe</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="build/style.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top p-4" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand m-0 brand">Hanoi Cafe</h1>
+            <button class="navbar-toggler btn" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item">
+                        <a href="#sobre-a-cafeteria" class="nav-link" id="botao-sobre">
+                            <i class="bi bi-house-door me-1"></i>
+                            Sobre a cafeteria
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#eventos" class="nav-link">
+                            <i class="bi bi-calendar-check me-1"></i>
+                            Eventos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#cardapio" class="nav-link">
+                        <i class="bi bi-card-text me-1"></i>    
+                            Nosso cardápio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#fale-conosco" class="nav-link">
+                            <i class="bi bi-chat-left-text me-1"></i>
+                            Fale conosco
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="#cabecalho" data-bs-smooth-scroll="true">
+        <section id="sobre-a-cafeteria">
+            <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="5000">
+                        <img src="/imgs/pexels-haleyve-3968061.jpg" alt="Foto do espaço interno da cafeteria">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="5000">
+                        <img src="/imgs/pexels-ketut-subiyanto-4349800.jpg" alt="Foto dos baristas preparando o café">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="5000">
+                        <img src="imgs/pexels-chevanon-302899.jpg" alt="Foto de um cappucino">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+            <div class="pt-5 pb-5">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="/imgs/pexels-haleyve-3968061.jpg" class="d-block w-100 rounded mt-sm-5" alt="Foto do espaço interno da cafeteria">
+                        </div>
+                        <div class="col-md-7">
+                            <h2 style="color: #A64826;">
+                                Sobre a cafeteria
+                            </h2>
+                            <p>
+                                Conheça Hanoi Cafe, uma cafeteria que lhe espera no fim de cada caminho, e no começo de cada sonho. 
+                                <br>
+                                <br>
+                                Aqui, arte e café caminham juntos: cada aroma desenha miragens e inspira novas histórias.
+                                Em nosso acervo móvel, pequenos artistas desenham grandes histórias. 
+                                <br>
+                                <br>
+                                Venha viver essa experiência!
+                            </p>
+                            <h3>
+                                Sobre o espaço
+                            </h3>
+                            <p>
+O espaço da Hanoi Café possui uma atmosfera acolhedora, em que cada canto foi desenhado para inspirar, seja para trabalhar em silêncio, encontrar amigos ou apenas aproveitar os aromas da casa. 
+<br>
+<br>
+Contamos com:
+                            </p>
+                            <ul>
+                                <li> <strong>Exposições rotativas de artistas locais</strong>, preenchendo toda a cafeteria</li>
+                                <li><strong>Biblioteca para leitura no próprio espaço</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="eventos" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="text-center">
+                        Para todas as ocasiões
+                    </h2>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <img src="imgs/pexels-natalie-bond-320378-3371094.jpg" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="fs-4">
+                            Aniversários
+                        </h3>
+                        <p>
+                            Celebre momentos especiais em um ambiente aconchegante e cheio de personalidade. Seja um encontro íntimo ou uma comemoração, nossa cafeteria oferece o clima perfeito para reunir quem você ama, acompanhado com bons cafés e boas memórias.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="imgs/pexels-cottonbro-5529903.jpg" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="fs-4">
+                            Happy hour
+                        </h3>
+                        <p>
+                            Descontração e boas conversas combinam com um café acolhedor. Aproveite nosso espaço para relaxar após o trabalho, reunir amigos ou compartilhar risadas. Drinks leves, cafés especiais e um ambiente que convida a ficar um pouco mais.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="imgs/pexels-shkrabaanthony-4442081.jpg" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="fs-4">
+                            Exposições
+                        </h3>
+                        <p>
+                            Artistas locais e pequenos criadores transformam a cafeteria em uma galeria viva diferente a cada temporada. A cada nova visita, as obras preenchem o ambiente com cores e novos significados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="cardapio" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="mb-5">Nosso cardápio</h2>
+                </div>
+                <div class="row">
+                    <aside class="col-md-2">
+                        <nav class="nav nav-pills flex-column">
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-quentes" class=" fw-bold text-start nav-link active">Bebidas quentes</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-frias" class=" fw-bold text-start nav-link">Bebidas frias</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-autorais" class=" fw-bold text-start nav-link">Bebidas autorais</button>
+                        </nav>
+                    </aside>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="bebidas-quentes">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-quentes/pexels-jwmedia-997656.jpg" alt="" class="rounded-1 d-block w-100">
+                                        <h5 class="nome-bebida mt-2">Expresso</h5>
+                                        <p class="sobre-a-bebida mt-3"><strong>Composição:</strong> 18 g de café diluídos em 36 ml de água</p>
+                                        <h6 class="mb-4">R$ 5,50</h6>    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-quentes/pexels-ahsenilist-11127463.jpg" alt="" class="rounded-1 d-block w-100">
+                                        <h5 class="nome-bebida mt-2">Expresso duplo</h5>
+                                        <p class="sobre-a-bebida mt-3"><strong>Composição:</strong> 36 g de café diluídos em 72 ml de água</p>
+                                        <h6 class="mb-4">R$ 6,50</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-quentes/ai-generated-7987099_1280.jpg" alt="" class="rounded-1 d-block w-100">
+                                        <h5 class="nome-bebida mt-2">Americano</h5>
+                                        <p class="sobre-a-bebida mt-3"><strong>Composição:</strong> 18 g de café diluídos 150 ml de água</p>
+                                        <h6 class="mb-4">R$ 7,00</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-quentes/pexels-dantemunozphoto-15268786.jpg" alt="" class="rounded-1 d-block w-100">
+                                        <h5 class="nome-bebida mt-2">Machiatto</h5>
+                                        <p class="sobre-a-bebida mt-3"><strong>Composição:</strong> expresso com uma dose de leite</p>
+                                        <h6 class="mb-4">R$ 7,40</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-quentes/pexels-mehmet-34925171.jpg" alt="" class="rounded-1 d-block w-100">
+                                        <h5 class="nome-bebida mt-2">Latte</h5>
+                                        <p class="sobre-a-bebida mt-3"><strong>Composição:</strong> 18g de café diluídos em 230 ml de leite</p>
+                                        <h6 class="mb-4">R$ 8,60</h6>    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-quentes/pexels-exnl-2227126.jpg" alt="" class="rounded-1 d-block w-100">
+                                        <h5 class="nome-bebida mt-2">Matcha Latte</h5>
+                                        <p class="sobre-a-bebida mt-3"><strong>Composição:</strong> Matcha, leite, um toque de baunilha e de canela</p>
+                                        <h6 class="mb-4">R$ 10,00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tab-pane" id="bebidas-frias">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-frias/pexels-alpyildizlar-14994928.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Latte de Baunilha</h5>
+                                        <p class="sobre-a-bebida mt-3"> <strong>Composição:</strong> Latte gelado com toque de baunilha e leite cremoso, com notas de cacau</p>
+                                        <h6 class="mb-4">R$ 14,00</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-frias/pexels-ekrulila-2615323.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Café Neblina Gelada</h5>
+                                        <p class="sobre-a-bebida mt-3"> <strong>Composição:</strong> Café espresso gelado com creme leve e notas de cacau</p>
+                                        <h6 class="mb-4">R$ 12,00</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-frias/pexels-hilmiisilak-13129674.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Caramelo Gelado</h5>
+                                        <p class="sobre-a-bebida mt-3"> <strong>Composição:</strong> Café gelado com calda de caramelo artesanal e leite fresco. Doçura equilibrada</p>
+                                        <h6 class="mb-4">R$ 15,00</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-frias/pexels-mina-baser-846200016-34969154.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Nuvem de Caramelo</h5>
+                                        <p class="sobre-a-bebida mt-3"> <strong>Composição:</strong> Bebida gelada com leite, caramelo e espuma cremosa. Leve e saborosa</p>
+                                        <h6 class="mb-4">R$ 16,00</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-frias/pexels-slytonic-34898199.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Ponche Gelado</h5>
+                                        <p class="sobre-a-bebida mt-3"> <strong>Composição:</strong> Mistura gelada do Café Neblina Gelada com caramelo. Delicioso e vibrante</p>
+                                        <h6 class="mb-4">R$ 14,50</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-frias/pexels-soc-nang-d-ng-2150345854-33792901.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Matcha Brisa Verde</h5>
+                                        <p class="sobre-a-bebida mt-3"> <strong>Composição:</strong> Matcha premium com leite gelado, levemente adoçado</p>
+                                        <h6 class="mb-4">R$ 17,00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tab-pane" id="bebidas-autorais">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-autorais/pexels-amandasoucha-22702617.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Cacau do Oriente</h5>
+                                        <p class="sobre-a-bebida mt-3">Bebida cremosa com chocolate intenso, leite gelado e calda artesanal de cacau vietnamita. Finalizada com fios de chocolate</p>
+                                        <h6 class="mb-4">R$ 18,00</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-autorais/pexels-notsoaakash-30147974.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Espresso Crocante</h5>
+                                        <p class="sobre-a-bebida mt-3">Blend exclusivo de espresso gelado batido com leite e toque de creme, finalizado com farofa crocante de biscoito amanteigado</p>
+                                        <h6 class="mb-4">R$ 16,00</h6>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="/imgs/bebidas-autorais/pexels-solodsha-8105084.jpg" alt="" class="d-block w-100">
+                                        <h5 class="mt-2">Latte Flor de Lótus</h5>
+                                        <p class="sobre-a-bebida mt-3">Latte gelado especial com infusão suave de flor de lótus, leite cremoso e leve toque de mel. Finalização aromática com pétalas comestíveis</p>
+                                        <h6 class="mb-4">R$ 19,00</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="fale-conosco" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row pb-4">
+                    <h2 class="text-center ">
+                        Fale Conosco
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-7">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label fw-bold">Seu nome</label>
+                                <input type="text" id="nome" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold">Seu e-mail</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label fw-bold">Seu telefone (opcional)</label>
+                                <input type="tel" id="telefone" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label fw-bold">Seu mensagem</label>
+                                <textarea id="mensagem" class="form-control" required></textarea>
+                            </div>
+                            <button type="submit" class="btn" id="botao-enviar">Enviar</button>
+                        </form>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="row">
+                            <h3>
+                                <i class="bi bi-hand-thumbs-up-fill"></i>
+                                Redes sociais
+                            </h3>
+                            <ul class="social-links">
+                                <li class="fs-5">
+                                    <a href="">
+                                        <i class="bi bi-facebook" style="color: #462316;"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5 ms-1 me-1">
+                                    <a href="">
+                                        <i class="bi bi-instagram" style="color: #462316;"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5">
+                                    <a href="">
+                                        <i class="bi bi-whatsapp" style="color: #462316;"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="row mt-4">
+                            <h3>
+                                <i class="bi bi-cursor-fill"></i>
+                                Endereço
+                            </h3>
+                            <p>
+                                Rua Eu , 303, Meu Bairro
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
